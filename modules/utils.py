@@ -1,0 +1,10 @@
+def show_menu():
+    print("\n===== Menu =====")
+    print("1. View Products")
+    print("2. Add Products to Cart")
+    print("3. Remove Product from Cart")
+    print("4. View Cart")
+    print("5. Checkout")
+    print("6. View Transaction History")
+    print("7. Search Product")
+    print("8. Exit")

@@ -1,0 +1,183 @@
+# 🛒 Cart Shopping Project
+
+
+## 📖 Overview
+
+A **Python-based console shopping cart system** that allows users to:
+
+* 🛍️ View products available for purchase
+* ➕ Add **multiple different products** to the cart at once
+* ➖ Remove **multiple products** from the cart at once
+* 🛒 View the cart with quantities and total prices
+* 💳 Checkout with **coupon discounts**
+* 🗂️ Maintain a persistent **transaction history** saved in `transactions.json`
+* 🔍 Search products by name
+* 🔐 Login authentication for users
+
+This project is modular, optimized, and fully console-based.
+
+---
+
+## 🗂️ Project Structure
+
+```
+Cart Shopping Project/
+│── main.py                # Main program
+│── modules/
+│   ├── authentication.py  # Login authentication
+│   ├── cart.py            # Add, remove, view cart
+│   ├── products.py        # Product list and search
+│   ├── checkout.py        # Checkout and discounts
+│   ├── discount.py        # Apply coupon discounts
+│   ├── history.py         # Transaction history
+│   ├── utils.py           # Menu display
+│── transactions.json      # Saved transactions (auto-created)
+```
+
+---
+
+## 🌟 Features
+
+| Feature                 | Description                                               |
+| ----------------------- | --------------------------------------------------------- |
+| 🔐 User Authentication  | Login with username and password                          |
+| 🛍️ View Products       | List all products with IDs and prices                     |
+| ➕ Add Products          | Add multiple different products at once (qty=1)           |
+| ➖ Remove Products       | Remove multiple different products at once (decrease qty) |
+| 🛒 View Cart            | See all items with quantities and total price             |
+| 💳 Checkout             | Apply coupon codes and confirm purchase                   |
+| 🗂️ Transaction History | View all past transactions saved in JSON                  |
+| 🔍 Search Product       | Search products by name                                   |
+
+---
+
+**1. Product List**
+
+```
+1. Laptop - ₹50000
+2. Smartphone - ₹20000
+3. Headphones - ₹2000
+4. Shoes - ₹1500
+5. Watch - ₹3000
+6. Backpack - ₹1200
+```
+
+**2. Add Products to Cart**
+
+```
+Enter product IDs to add (format: id,id,...): 2,3,5
+Added Smartphone ✅
+Added Headphones ✅
+Added Watch ✅
+```
+
+**3. View Cart**
+
+```
+===== Your Cart =====
+- Smartphone x1 = ₹20000
+- Headphones x1 = ₹2000
+- Watch x1 = ₹3000
+=====================
+```
+
+**4. Checkout**
+
+```
+Subtotal: ₹25000
+Enter coupon code (or press Enter to skip): SAVE10
+Coupon applied ✅ 10% OFF
+Discount: ₹2500.00
+Final Total: ₹22500.00
+Purchase successful 🎉
+```
+
+**5. Transaction History**
+
+```
+1. Time: 2025-10-04 20:30:15 | Items: Smartphone x1, Headphones x1, Watch x1 | Total: ₹22500.0
+```
+
+---
+
+## ⚡ How to Run
+
+1. Clone or download the repository:
+
+```bash
+git clone <your-repo-url>
+cd "Cart Shopping Project"
+```
+
+2. Make sure Python 3.x is installed.
+3. Run the program:
+
+```bash
+python main.py
+```
+
+4. Login using default users:
+
+```
+user1 / pass1
+user2 / pass2
+```
+
+5. Use the on-screen menu to interact with the cart.
+
+---
+
+## 📌 Input Formats
+
+**Add Products**
+
+```
+Enter product IDs to add (format: id,id,...): 2,3,5
+```
+
+* Adds Smartphone, Headphones, Watch (qty = 1 each)
+
+**Remove Products**
+
+```
+Enter product IDs to remove (format: id,id,...): 2,5
+```
+
+* Removes Smartphone and Watch by 1 quantity each
+
+**Checkout**
+
+* Enter a coupon code or press Enter to skip:
+
+```
+SAVE10 → 10% discount
+SAVE20 → 20% discount
+WELCOME5 → 5% discount
+```
+
+---
+
+## ✅ Example Transaction History (`transactions.json`)
+
+```json
+[
+    {
+        "time": "2025-10-04 20:30:15",
+        "items": ["Smartphone x1", "Headphones x1", "Watch x1"],
+        "total": 22500.0
+    }
+]
+```
+
+---
+
+## 👨‍💻 Future Enhancements
+
+* Add **dynamic quantity input** for each product
+* Implement **user registration system**
+* Add **categories and filters for products**
+* GUI version using **Tkinter** or **PyQt**
+* Store data in **database** instead of JSON
+
+---
+
